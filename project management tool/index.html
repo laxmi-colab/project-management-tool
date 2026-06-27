@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Tool</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>
+            <i class="fas fa-diagram-project"></i>
+            Project Management Tool
+        </h1>
+
+        <p>
+            Create Projects • Assign Tasks • Track Progress
+        </p>
+    </header>
+
+    <div class="container">
+
+        <!-- Dashboard -->
+        <div class="dashboard">
+
+            <div class="card project-card">
+                <i class="fas fa-folder-open"></i>
+                <h2 id="totalProjects">0</h2>
+                <p>Total Projects</p>
+            </div>
+
+            <div class="card task-card">
+                <i class="fas fa-list-check"></i>
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="card completed-card">
+                <i class="fas fa-circle-check"></i>
+                <h2 id="completedTasks">0</h2>
+                <p>Completed Tasks</p>
+            </div>
+
+            <div class="card pending-card">
+                <i class="fas fa-hourglass-half"></i>
+                <h2 id="pendingTasks">0</h2>
+                <p>Pending Tasks</p>
+            </div>
+
+        </div>
+
+        <!-- Create Project Form -->
+        <div class="project-form">
+
+            <h2>
+                <i class="fas fa-plus-circle"></i>
+                Create New Project
+            </h2>
+
+            <input
+                type="text"
+                id="projectName"
+                placeholder="Enter Project Name">
+
+            <textarea
+                id="projectDesc"
+                rows="4"
+                placeholder="Enter Project Description"></textarea>
+
+            <button
+                class="create-btn"
+                onclick="createProject()">
+
+                <i class="fas fa-plus"></i>
+                Create Project
+
+            </button>
+
+        </div>
+
+        <!-- Projects Display Area -->
+        <div id="projectContainer"></div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Project Management Tool | Built with HTML, CSS & JavaScript
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
